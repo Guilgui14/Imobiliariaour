@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Acesso Adm</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css" />
+  <link rel="stylesheet" href="rascunho.css">
+</head>
+<body>
+  <div class="layout">
+ 
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <div class="sb-logo">
+      <div class="sb-logo-icon"><i class="ti ti-building-estate"></i></div>
+      <span class="sb-logo-text">ImóvelAdmin</span>
+    </div>
+ 
+    <button class="sb-btn active">
+      <i class="ti ti-home"></i>
+      <span class="sb-btn-label">Início</span>
+    </button>
+    <button class="sb-btn">
+      <i class="ti ti-building"></i>
+      <span class="sb-btn-label">Imóveis</span>
+    </button>
+    <button class="sb-btn">
+      <i class="ti ti-plus"></i>
+      <span class="sb-btn-label">Novo imóvel</span>
+    </button>
+ 
+    <div class="sb-divider"></div>
+ 
+    <button class="sb-btn">
+      <i class="ti ti-checkbox"></i>
+      <span class="sb-btn-label">Tarefas</span>
+    </button>
+    <button class="sb-btn">
+      <i class="ti ti-users"></i>
+      <span class="sb-btn-label">Clientes</span>
+    </button>
+    <button class="sb-btn">
+      <i class="ti ti-chart-bar"></i>
+      <span class="sb-btn-label">Relatórios</span>
+    </button>
+ 
+    <div class="sb-spacer"></div>
+    <div class="sb-divider"></div>
+ 
+    <button class="sb-btn">
+      <i class="ti ti-settings"></i>
+      <span class="sb-btn-label">Configurações</span>
+    </button>
+  </aside>
+ 
+  <!-- MAIN -->
+  <div class="main">
+ 
+    <!-- TOPBAR --> <!--barra superior, adicionar novo imovel e filtro de busca-->
+    <header class="topbar">
+      <span class="topbar-title">Painel Imoveis</span>
+      <div class="search-box">
+        <i class="ti ti-search"></i>
+        <input type="text" placeholder="Buscar imóveis..." />
+      </div>
+      <button class="btn-add">
+        <i class="ti ti-plus"></i> Novo imóvel
+      </button>
+    </header>
+ 
+    <!-- CONTENT -->
+    <main class="content">
+ 
+      <!-- Estatus de venda e locação e negociação -->
+      <div class="stats">
+        <div class="stat">
+          <div class="stat-label">Total de imóveis</div>
+          <div class="stat-value">24</div>
+        </div>
+        <div class="stat">
+          <div class="stat-label">Disponíveis</div>
+          <div class="stat-value blue">8</div>
+        </div>
+        <div class="stat">
+          <div class="stat-label">Vendidos</div>
+          <div class="stat-value green">2</div>
+        </div>
+      
+      </div>
+ 
+      <!-- SECTION HEADER -->
+      <div class="section-header">
+        <span class="section-title">Imoveis atuais</span>
+        <div class="filter-tabs">
+          <button class="tab active">Todos</button>
+          <button class="tab">Aluguel</button>
+          <button class="tab">Venda</button>
+        </div>
+      </div>
+ 
+      <!-- CARDS -->
+      <div class="cards">
+ 
+        <div class="card">
+          <div class="card-img blue-img">
+            <img src="{/img/apartamento.jpg}" alt="Apartamento">  
+             
+          </div>
+          <div class="card-body">
+            <div class="card-title">Arapoti-Centro</div>
+            <div class="card-loc"><i class="ti ti-map-pin"></i> Arapoti, PR</div>
+            <div class="card-price">R$ 2.500/mês</div>
+            <div class="card-actions">
+              <button class="btn-edit"><i class="ti ti-edit"></i> Editar</button>
+              <button class="btn-del"><i class="ti ti-trash"></i></button>
+            </div>
+          </div>
+        </div>
+ 
+        <div class="card">
+          <div class="card-img green-img">
+            <i class="ti ti-home"></i>
+          </div>
+          <div class="card-body">
+            <div class="card-title">Jardim das Acácias</div>
+            <div class="card-loc"><i class="ti ti-map-pin"></i> Arapoti, PR</div>
+            <div class="card-price">R$ 380.000</div>
+            <div class="card-actions">
+              <button class="btn-edit"><i class="ti ti-edit"></i> Editar</button>
+              <button class="btn-del"><i class="ti ti-trash"></i></button>
+            </div>
+          </div>
+        </div>
+ 
+        <div class="card">
+          <div class="card-img amber-img">
+            <i class="ti ti-building-community"></i>
+          </div>
+          <div class="card-body">
+            <div class="card-title">Residencial Parque Sul</div>
+            <div class="card-loc"><i class="ti ti-map-pin"></i> Arapoti, PR</div>
+            <div class="card-price">R$ 1.800/mês</div>
+            <div class="card-actions">
+              <button class="btn-edit"><i class="ti ti-edit"></i> Editar</button>
+              <button class="btn-del"><i class="ti ti-trash"></i></button>
+            </div>
+          </div>
+        </div>
+ 
+        <div class="card">
+          <div class="card-img blue-img">
+            <i class="ti ti-building"></i>
+          </div>
+          <div class="card-body">
+            <div class="card-title">Vila Nova Esperança</div>
+            <div class="card-loc"><i class="ti ti-map-pin"></i> Arapoti, PR</div>
+            <div class="card-price">R$ 650.000</div>
+            <div class="card-actions">
+              <button class="btn-edit"><i class="ti ti-edit"></i> Editar</button>
+              <button class="btn-del"><i class="ti ti-trash"></i></button>
+            </div>
+          </div>
+        </div>
+ 
+        <div class="card">
+          <div class="card-img green-img">
+            <i class="ti ti-home-2"></i>
+          </div>
+          <div class="card-body">
+            <div class="card-title">Bairro das Flores</div>
+            <div class="card-loc">
+              <i class="ti ti-map-pin">
+              </i> Arapoti, PR</div>
+      
+            <div class="card-price">R$ 3.200/mês</div>
+
+            <div class="card-actions">
+              <button class="btn-edit"><i class="ti ti-edit"></i> Editar</button>
+              <button class="btn-del"><i class="ti ti-trash"></i></button>
+            </div>
+          </div>
+        </div>
+
+
+         <div class="card">
+          <div class="card-img green-img">
+            <i class="ti ti-home-2"></i>
+          </div>
+          <div class="card-body">
+            <div class="card-title">Bairro das Flores</div>
+            <div class="card-loc">
+              <i class="ti ti-map-pin">
+              </i> Arapoti, PR</div>
+      
+            <div class="card-price">R$ 3.200/mês</div>
+            
+            <div class="card-actions">
+              <button class="btn-edit"><i class="ti ti-edit"></i> Editar</button>
+              <button class="btn-del"><i class="ti ti-trash"></i></button>
+            </div>
+          </div>
+        </div>
+
+
+
+
+         <div class="card">
+          <div class="card-img green-img">
+            <i class="ti ti-home-2"></i>
+          </div>
+          <div class="card-body">
+            <div class="card-title">Bairro das Flores</div>
+            <div class="card-loc">
+              <i class="ti ti-map-pin">
+              </i> Arapoti, PR</div>
+      
+            <div class="card-price">R$ 3.200/mês</div>
+            
+            <div class="card-actions">
+              <button class="btn-edit"><i class="ti ti-edit"></i> Editar</button>
+              <button class="btn-del"><i class="ti ti-trash"></i></button>
+            </div>
+          </div>
+        </div>
+
+
+
+         <div class="card">
+          <div class="card-img green-img">
+            <i class="ti ti-home-2"></i>
+          </div>
+          <div class="card-body">
+            <div class="card-title">Bairro das Flores</div>
+            <div class="card-loc">
+              <i class="ti ti-map-pin">
+              </i> Arapoti, PR</div>
+      
+            <div class="card-price">R$ 3.200/mês</div>
+            
+            <div class="card-actions">
+              <button class="btn-edit"><i class="ti ti-edit"></i> Editar</button>
+              <button class="btn-del"><i class="ti ti-trash"></i></button>
+            </div>
+          </div>
+        </div>
+ 
+      </div>
+    </main>
+  </div>
+</div>
+ 
+<script>
+  // Filtro de tabs
+  document.querySelectorAll('.tab').forEach(tab => {
+    tab.addEventListener('click', () => {
+      document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+      tab.classList.add('active');
+    });
+  });
+ 
+  // Highlight sidebar item ativo
+  document.querySelectorAll('.sb-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.sb-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+    });
+  });
+</script>
+</body>
+</html>
